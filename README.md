@@ -15,8 +15,6 @@
 
 **[闲鱼资料自动化](https://github.com/3432952573xx-coder/xianyu-auto)**　`FastAPI` `SQLite`<br>通过飞书审核资料，批准后再发布并配置自动发货。
 
-**[二叉树实验](https://github.com/3432952573xx-coder/datastructure-binary-tree)**　`C` `Make`<br>把算式解析成树，练习遍历、求值和不同的存储方式。
-
 ### <img src="./chart.png" width="24" alt=""> GitHub 足迹 · 过去一年
 
 ![过去一年的贡献次数、活跃天数、代码提交和合并请求](https://raw.githubusercontent.com/3432952573xx-coder/3432952573xx-coder/output/stats.svg)
