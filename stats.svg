@@ -11,13 +11,13 @@
 <use href="#spark" x="240"/><use href="#spark" x="480"/>
 <g text-anchor="middle" font-family="system-ui,sans-serif">
 <g transform="translate(120 0)">
-    <text y="89" font-size="56" font-weight="bold" fill="#94d5ff">26</text>
+    <text y="89" font-size="56" font-weight="bold" fill="#94d5ff">27</text>
     <text y="132" font-size="25" fill="#f3eaff">贡献次数</text></g>
 <g transform="translate(360 0)">
     <text y="89" font-size="56" font-weight="bold" fill="#adc6ff">9</text>
     <text y="132" font-size="25" fill="#f3eaff">活跃天数</text></g>
 <g transform="translate(600 0)">
-    <text y="89" font-size="56" font-weight="bold" fill="#c1b5ff">10</text>
+    <text y="89" font-size="56" font-weight="bold" fill="#c1b5ff">12</text>
     <text y="132" font-size="25" fill="#f3eaff">代码提交</text></g>
 <g transform="translate(840 0)">
     <text y="89" font-size="56" font-weight="bold" fill="#dfbdff">2</text>
