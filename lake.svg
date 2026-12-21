@@ -1,6 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
 <title>Hina · 西湖暮色</title>
+<style>
+  @keyframes type {
+    0%, 8% { transform: translateX(0); }
+    49%, 85% { transform: translateX(288px); }
+    100% { transform: translateX(0); }
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+  .reveal { transform: translateX(288px); }
+  .cursor { display: none; }
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal { animation: type 6s steps(18,end) infinite; }
+    .cursor { display: inline; animation: blink .8s step-end infinite; }
+  }
+</style>
 <defs>
+  <clipPath id="typing"><rect class="reveal" x="-204" y="135" width="288" height="30"/></clipPath>
   <linearGradient id="sky" x2="0" y2="1">
     <stop stop-color="#81b7bf"/><stop offset=".48" stop-color="#ffdfb7"/><stop offset=".72" stop-color="#ffa47e"/>
   </linearGradient>
@@ -39,6 +54,7 @@
     <path d="M0 201Q51 190 143 219T336 243L0 250Z"/>
   </g>
   <text x="76" y="128" font-family="Georgia,serif" font-size="126" font-weight="bold" letter-spacing="-5" fill="#123c46">Hina</text>
-  <text x="84" y="159" font-family="monospace" font-size="19" letter-spacing="5" fill="#123c46">CODE &amp; FIELD NOTES</text>
+  <text clip-path="url(#typing)" textLength="288" lengthAdjust="spacingAndGlyphs" x="84" y="159" font-family="monospace" font-size="19" letter-spacing="5" fill="#123c46">CODE &amp; FIELD NOTES</text>
+  <g class="reveal"><path class="cursor" stroke="#123c46" stroke-width="3" d="M85 141v21"/></g>
 </g>
 </svg>
