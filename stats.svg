@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 174" width="960" height="174">
+<title>GitHub 过去一年的贡献</title>
+<rect width="960" height="174" rx="18" fill="#123c46"/>
+<path d="M240 38v98M480 38v98M720 38v98" stroke="#38636b"/>
+<g text-anchor="middle" font-family="system-ui,sans-serif">
+<g transform="translate(120 0)">
+    <text y="89" font-size="56" font-weight="bold" fill="#ffb687">20</text>
+    <text y="132" font-size="22" fill="#e1f2f1">贡献次数</text></g>
+<g transform="translate(360 0)">
+    <text y="89" font-size="56" font-weight="bold" fill="#a4eee0">9</text>
+    <text y="132" font-size="22" fill="#e1f2f1">活跃天数</text></g>
+<g transform="translate(600 0)">
+    <text y="89" font-size="56" font-weight="bold" fill="#a4eee0">4</text>
+    <text y="132" font-size="22" fill="#e1f2f1">代码提交</text></g>
+<g transform="translate(840 0)">
+    <text y="89" font-size="56" font-weight="bold" fill="#a4eee0">2</text>
+    <text y="132" font-size="22" fill="#e1f2f1">合并请求</text></g>
+</g></svg>
