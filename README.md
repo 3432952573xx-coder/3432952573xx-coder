@@ -15,7 +15,7 @@
 
 **[闲鱼资料自动化](https://github.com/3432952573xx-coder/xianyu-auto)**　`FastAPI` `SQLite`<br>通过飞书审核资料，批准后再发布并配置自动发货。
 
-### <img src="./chart.png" width="24" alt=""> GitHub 足迹 · 过去一年
+<img width="100%" src="./footprints.svg" alt="GitHub 足迹 · 过去一年">
 
 ![过去一年的贡献次数、活跃天数、代码提交和合并请求](https://raw.githubusercontent.com/3432952573xx-coder/3432952573xx-coder/output/stats.svg)
 

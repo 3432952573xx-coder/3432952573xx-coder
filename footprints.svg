@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="108" viewBox="0 0 960 108">
+  <title>GitHub 足迹 · 过去一年</title>
+  <defs>
+    <linearGradient id="sky">
+      <stop stop-color="#071b40"/>
+      <stop offset=".48" stop-color="#173474"/>
+      <stop offset="1" stop-color="#562884"/>
+    </linearGradient>
+    <path id="star" d="M-3-9h6v6h6v6H3v6h-6V3h-6v-6h6z"/>
+    <clipPath id="edge"><rect width="960" height="108" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="960" height="108" fill="url(#sky)"/>
+    <path fill="#9979f5" opacity=".5" d="M540 108v-9h45v-9h35V79h30V67h35v12h24v10h43V70h35V58h30V45h35V32h39v13h23v13h46v50Z"/>
+    <path fill="#281957" d="M619 108V98h75V86h41V75h28V62h29V49h34v13h25v13h36V60h31V46h26V32h16v76Z"/>
+    <use href="#star" x="604" y="41" fill="#8aceff"/>
+    <use href="#star" x="758" y="27" fill="#edd6ff"/>
+    <use href="#star" x="908" y="77" fill="#be9aff"/>
+    <path fill="#cac6ff" d="M536 71h5v5h-5zM672 22h5v5h-5zM712 57h5v5h-5zM835 21h5v5h-5zM929 19h5v5h-5z"/>
+  </g>
+  <path fill="#86ccff" d="M38 56h12v18H38z"/>
+  <path fill="#a6a9ff" d="M56 44h12v30H56z"/>
+  <path fill="#d9b3ff" d="M74 32h12v42H74z"/>
+  <text x="112" y="68" font-family="system-ui,sans-serif" font-size="38" font-weight="700" fill="#fff">GitHub 足迹<tspan fill="#c3d5ff" font-size="32" font-weight="500"> · 过去一年</tspan></text>
+</svg>
