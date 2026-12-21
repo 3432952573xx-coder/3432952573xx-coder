@@ -1,0 +1,50 @@
+name: Refresh profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 16 * * *'
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: output
+          path: dist
+      - name: Render GitHub stats
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  totalCommitContributions
+                  totalPullRequestContributions
+                  contributionCalendar {
+                    totalContributions
+                    weeks { contributionDays { contributionCount } }
+                  }
+                }
+              }
+            }' | python3 .github/stats.py > dist/stats.svg
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#ec7448&color_dots=#dfedee,#9ed9d3,#53b6b2,#25888f,#125465
+            dist/snake-dark.svg?color_snake=#ffae7c&color_dots=#1b303a,#235563,#30878b,#51bdb6,#a4eee0
+      - name: Publish changed images
+        working-directory: dist
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats.svg snake.svg snake-dark.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh contribution graphics"
+          git push origin HEAD:output
