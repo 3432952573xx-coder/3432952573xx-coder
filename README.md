@@ -1,4 +1,7 @@
-![Hina · 戴红围巾的像素小恐龙在星空下跃过仙人掌](./dino.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./dino.svg">
+  <img width="100%" alt="Hina · 戴红围巾的像素小恐龙在星空下奔跑" src="./dino.gif">
+</picture>
 
 ### 你好，我是 Hina 👋
 
