@@ -37,8 +37,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#ec4899&color_dots=#ede7fa,#d1b9fc,#ab80f4,#8450d8,#54289e
-            dist/snake-dark.svg?color_snake=#ffa8dc&color_dots=#2d2345,#56358b,#8953d4,#b58aff,#e1caff
+            dist/snake.svg?color_snake=#ec4899&color_dots=#e3eaf8,#a4c4ff,#597bdc,#6445b0,#112e69
+            dist/snake-dark.svg?color_snake=#ffa8dc&color_dots=#15294c,#2f5596,#567de1,#9675ed,#d5baff
       - name: Publish changed images
         working-directory: dist
         run: |
