@@ -9,11 +9,7 @@
 
 ### <img src="./game.png" width="24" alt=""> 精选项目
 
-**[野有计划](https://github.com/3432952573xx-coder/hangzhou-wild-weekly)**　`TypeScript` `IndexedDB`<br>导入 GPX 或 KML 路线，安排一周的杭州户外运动。
-
-**[书间](https://github.com/3432952573xx-coder/shujian-campus-books)**　`React` `TypeScript`<br>在校园二手书市场原型里上架旧书、给卖家留言、约定交接。
-
-**[闲鱼资料自动化](https://github.com/3432952573xx-coder/xianyu-auto)**　`FastAPI` `SQLite`<br>通过飞书审核资料，批准后再发布并配置自动发货。
+**[星轴](https://github.com/3432952573xx-coder/star-axis)**　`React` `TypeScript`<br>在本地深空画布上整理参考图与分镜，自主接入模型生图、生成视频并配音。
 
 ### <img src="./chart.png" width="24" alt=""> GitHub 足迹 · 过去一年
 
